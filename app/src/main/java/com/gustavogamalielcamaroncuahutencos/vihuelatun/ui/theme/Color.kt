@@ -2,10 +2,26 @@ package com.gustavogamalielcamaroncuahutencos.vihuelatun.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val Purple80 = Color(0xFFD0BCFF)
-val PurpleGrey80 = Color(0xFFCCC2DC)
-val Pink80 = Color(0xFFEFB8C8)
+// Paleta clara, amigable (inspiración Duolingo / Chess.com)
+val CreamBackground = Color(0xFFF7F5F0)
+val SurfaceWhite = Color(0xFFFFFFFF)
+val InkPrimary = Color(0xFF1F1F1F)
+val InkSecondary = Color(0xFF6B6B6B)
+val InkMuted = Color(0xFF9A9A9A)
 
-val Purple40 = Color(0xFF6650a4)
-val PurpleGrey40 = Color(0xFF625b71)
-val Pink40 = Color(0xFF7D5260)
+val BrandGreen = Color(0xFF58CC02)
+val BrandGreenDark = Color(0xFF46A302)
+val BrandOrange = Color(0xFFFF9600)
+val BrandBlue = Color(0xFF1CB0F6)
+val BrandRed = Color(0xFFFF4B4B)
+val BrandGold = Color(0xFFE8A838)
+
+val ChipIdle = Color(0xFFEEEAE2)
+val ChipSelected = Color(0xFF1F1F1F)
+val TrackIdle = Color(0xFFE6E2DA)
+val CircleRing = Color(0xFFE8E4DC)
+
+// Dark (por si el sistema lo pide)
+val DarkBackground = Color(0xFF121212)
+val DarkSurface = Color(0xFF1E1E1E)
+val DarkInk = Color(0xFFF5F5F5)

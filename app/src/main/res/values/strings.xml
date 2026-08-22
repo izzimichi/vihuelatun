@@ -1,3 +1,18 @@
 <resources>
-    <string name="app_name">vihuelatun</string>
+    <string name="app_name">Vihuelatun</string>
+    <string name="instrument_vihuela">Vihuela</string>
+    <string name="instrument_guitarron">Guitarrón</string>
+    <string name="listening">Escuchando…</string>
+    <string name="play_a_string">Toca una cuerda</string>
+    <string name="hero_subtitle">Afinador profesional para Vihuela y Guitarrón</string>
+    <string name="strings_title">Cuerdas</string>
+    <string name="permission_needed">Se necesita acceso al micrófono para afinar</string>
+    <string name="permission_desc">Vihuelatun necesita acceder al micrófono para escuchar las cuerdas y mostrar la afinación en tiempo real. No se envía audio a internet.</string>
+    <string name="open_settings">Abrir ajustes</string>
+    <string name="grant_permission">Permitir micrófono</string>
+    <string name="in_tune">Afinado</string>
+    <string name="too_low">Bajo</string>
+    <string name="too_high">Alto</string>
+    <string name="cents_format">%1$+d ¢</string>
+    <string name="string_label">Cuerda %1$d</string>
 </resources>

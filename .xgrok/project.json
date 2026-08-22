@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "setup": "integrated",
+  "languages": [
+    "Kotlin"
+  ],
+  "stacks": [
+    "Gradle"
+  ],
+  "markers": [
+    "build.gradle.kts"
+  ],
+  "createdAt": "2026-08-21T13:00:43.066Z",
+  "tool": "xgrok"
+}
